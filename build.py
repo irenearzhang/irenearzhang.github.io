@@ -40,7 +40,9 @@ SHELL = '''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{description}">
+<meta property="og:site_name" content="Irene Zhang">
 <meta property="og:title" content="{title}">
+<meta name="twitter:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
@@ -271,8 +273,8 @@ def render(data):
     policy = section('policy.json', dated)
     archive = section('writing.json', writing)
     pages = {
-        'index': ('Irene Zhang — Writer at ChinaTalk',
-                  'Irene Zhang is a San Francisco-based writer covering artificial intelligence, robotics and US-China relations at ChinaTalk. Selected writing, research and projects.',
+        'index': ('Irene Zhang',
+                  'Writing, projects, books and more from Irene Zhang. Reporting on AI, robotics and US-China relations for ChinaTalk.',
                   section('word.json', about, letter)),
         'writing': ('Writing', 'Essays, reporting and book reviews by Irene Zhang.',
                     f'{archive}\n<section id="policy"><h2>Policy publications</h2>{policy}</section>'),

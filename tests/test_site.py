@@ -77,8 +77,11 @@ class Updates(unittest.TestCase):
         self.assertEqual(home.count(script), 1)
         profile = json.loads(home.split(script)[1].split('</script>')[0])
         self.assertEqual(profile['@type'], 'ProfilePage')
-        self.assertEqual(profile['name'], 'Irene Zhang — Writer at ChinaTalk')
-        self.assertIn(f'<title>{profile["name"]}</title>', home)
+        self.assertEqual(profile['name'], 'Irene Zhang')
+        self.assertIn('<title>Irene Zhang</title>', home)
+        self.assertIn('<meta property="og:title" content="Irene Zhang">', home)
+        self.assertIn('<meta name="twitter:title" content="Irene Zhang">', home)
+        self.assertIn('<meta property="og:site_name" content="Irene Zhang">', home)
         self.assertIn(f'<meta name="description" content="{profile["description"]}">', home)
         person = profile['mainEntity']
         self.assertEqual(person['@type'], 'Person')
