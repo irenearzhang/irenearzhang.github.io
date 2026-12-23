@@ -71,6 +71,24 @@ class Updates(unittest.TestCase):
         return {p.name: (p.stat().st_mtime_ns, p.read_bytes()) for pattern in ('*.html', 'data/*')
                 for p in self.root.glob(pattern)}
 
+    def test_only_homepage_describes_the_author(self):
+        script = '<script type="application/ld+json">'
+        home = self.contents('index.html')
+        self.assertEqual(home.count(script), 1)
+        profile = json.loads(home.split(script)[1].split('</script>')[0])
+        self.assertEqual(profile['@type'], 'ProfilePage')
+        self.assertEqual(profile['name'], 'Irene Zhang — Writer at ChinaTalk')
+        self.assertIn(f'<title>{profile["name"]}</title>', home)
+        self.assertIn(f'<meta name="description" content="{profile["description"]}">', home)
+        person = profile['mainEntity']
+        self.assertEqual(person['@type'], 'Person')
+        self.assertEqual(person['name'], 'Irene Zhang')
+        self.assertEqual(person['worksFor']['name'], 'ChinaTalk')
+        for url in person['sameAs']:
+            self.assertIn(f'href="{url}"', home)
+        for slug in set(build.NAV) - {'index'}:
+            self.assertNotIn(script, self.contents(slug + '.html'))
+
     def test_repeat_build_and_stale_check(self):
         before = self.snapshot()
         self.command('--check')

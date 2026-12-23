@@ -46,7 +46,7 @@ SHELL = '''<!doctype html>
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{site}images/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{url}">{schema}
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/dm-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-latin-400-500.woff2" as="font" type="font/woff2" crossorigin>
@@ -80,6 +80,39 @@ def asset(name):
     return f'{name}?{digest}'
 
 
+def profile_schema(title, description):
+    profile = {
+        '@context': 'https://schema.org',
+        '@type': 'ProfilePage',
+        '@id': SITE + '#profile',
+        'url': SITE,
+        'name': title,
+        'description': description,
+        'mainEntity': {
+            '@type': 'Person',
+            '@id': SITE + '#irene-zhang',
+            'name': 'Irene Zhang',
+            'url': SITE,
+            'image': SITE + 'images/share.jpg',
+            'jobTitle': 'Writer',
+            'worksFor': {'@type': 'Organization', 'name': 'ChinaTalk', 'url': 'https://www.chinatalk.media/'},
+            'alumniOf': [
+                {'@type': 'CollegeOrUniversity', 'name': 'University of Oxford', 'url': 'https://www.ox.ac.uk/'},
+                {'@type': 'CollegeOrUniversity', 'name': 'Stanford University', 'url': 'https://www.stanford.edu/'},
+            ],
+            'knowsAbout': ['Artificial intelligence', 'Robotics', 'US-China relations'],
+            'sameAs': [
+                'https://www.linkedin.com/in/irenearzhang/',
+                'https://substack.com/@irenezhang',
+                'https://chinabooksreview.com/contributor/irene-zhang/',
+            ],
+        },
+    }
+    # JSON-LD is a data block, not executable JS. Keep literal closing tags out of it.
+    payload = json.dumps(profile, ensure_ascii=False, indent=2).replace('<', r'\u003c')
+    return f'\n<script type="application/ld+json">\n{payload}\n</script>'
+
+
 def page(slug, title, description, body, assets):
     nav = []
     for target, label in NAV.items():
@@ -87,8 +120,9 @@ def page(slug, title, description, body, assets):
         current = ' aria-current=page' if target == slug else ''
         nav.append(f'<a class="{target}" href="{url}"{current}>{label}</a>')
     canonical = SITE if slug == 'index' else SITE + slug + '.html'
+    schema = profile_schema(title, description) if slug == 'index' else ''
     return SHELL.format(title=escape(title), description=escape(description), site=SITE,
-                        nav=''.join(nav), body=body, slug=slug, url=canonical, **assets)
+                        nav=''.join(nav), body=body, slug=slug, url=canonical, schema=schema, **assets)
 
 
 def require(row, *fields):
@@ -237,7 +271,8 @@ def render(data):
     policy = section('policy.json', dated)
     archive = section('writing.json', writing)
     pages = {
-        'index': ('Irene Zhang', 'Irene Zhang writes about AI, robots, and US-China relations for ChinaTalk.',
+        'index': ('Irene Zhang — Writer at ChinaTalk',
+                  'Irene Zhang is a San Francisco-based writer covering artificial intelligence, robotics and US-China relations at ChinaTalk. Selected writing, research and projects.',
                   section('word.json', about, letter)),
         'writing': ('Writing', 'Essays, reporting and book reviews by Irene Zhang.',
                     f'{archive}\n<section id="policy"><h2>Policy publications</h2>{policy}</section>'),
