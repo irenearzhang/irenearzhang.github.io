@@ -1,0 +1,411 @@
+[
+ {
+  "date": "2026-11-20",
+  "title": "Robots Still Suck",
+  "url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "title": "MOFCOM’s New Rules: Digging For Leverage",
+  "url": "https://www.chinatalk.media/p/mofcoms-new-weapons-of-mass-construction",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "title": "The New Senators on China",
+  "url": "https://www.chinatalk.media/p/the-new-senators-on-china",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2026-10-21",
+  "title": "MOFCOM’s New Rules and the Future of Chinese AI",
+  "url": "https://www.chinatalk.media/p/mofcoms-new-ai-rules",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2026-09-18",
+  "title": "How Chinese AI Radicalizes",
+  "url": "https://www.chinatalk.media/p/how-anthropic-became-chinas-goliath",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2026-09-03",
+  "title": "China on the Hugging Face Incident",
+  "url": "https://www.chinatalk.media/p/china-on-the-hugging-face-incident",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2026-08-21",
+  "title": "Overcaffeinated in Indonesia",
+  "url": "https://www.chinatalk.media/p/overcaffeinated-in-indonesia",
+  "outlet": "ChinaTalk",
+  "favorite": 5,
+  "note": "Travel notes from the world’s fourth-biggest country."
+ },
+ {
+  "date": "2026-08-13",
+  "title": "The DeepSeek Thesis",
+  "url": "https://www.chinatalk.media/p/the-deepseek-thesis",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2026-07-24",
+  "title": "Chinese Labs’ Latest Product? Roleplay",
+  "url": "https://www.chinatalk.media/p/ai-roleplay-a-deep-dive",
+  "outlet": "ChinaTalk",
+  "favorite": 3,
+  "note": "Investigating how enthusiasts and AI researchers approach AI characterization."
+ },
+ {
+  "date": "2026-07-20",
+  "title": "China’s Mythos Moment",
+  "url": "https://www.chinatalk.media/p/chinas-mythos-moment-366",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2026-07-10",
+  "title": "“Eastern Data, Western Compute” is Fake",
+  "url": "https://www.chinatalk.media/p/eastern-data-western-compute-is-fake",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Nick Corvino"
+  ]
+ },
+ {
+  "date": "2026-06-19",
+  "title": "How Chinese make sense of the AI future",
+  "url": "https://www.chinatalk.media/p/chinese-society-has-an-ai-problem",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Nick Corvino"
+  ]
+ },
+ {
+  "date": "2026-05-27",
+  "title": "China’s Robotics Dream Began in 1972",
+  "url": "https://www.chinatalk.media/p/chinas-father-of-robotics",
+  "outlet": "ChinaTalk",
+  "favorite": 2,
+  "note": "Jiang Xinsong 蒋新松, the forgotten architect of Chinese industrial automation."
+ },
+ {
+  "date": "2026-05-03",
+  "title": "No Party, No Party",
+  "url": "https://www.chinatalk.media/p/no-party-no-party",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Jordan Schneider"
+  ]
+ },
+ {
+  "date": "2026-04-27",
+  "title": "DeepSeek V4",
+  "url": "https://www.chinatalk.media/p/deepseek-v4",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2026-04-14",
+  "title": "Claude Mythos: China Reacts",
+  "url": "https://www.chinatalk.media/p/chinese-reactions-to-claude-mythos",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2026-04-02",
+  "title": "Unitree Goes Public",
+  "url": "https://www.chinatalk.media/p/unitrees-ipo",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2026-03-24",
+  "title": "Chinese Titanium",
+  "url": "https://www.chinatalk.media/p/the-story-of-chinese-titanium",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2026-03-10",
+  "title": "Why Are Americans ‘Chinamaxxing’? Look in the Mirror.",
+  "url": "https://www.washingtonpost.com/opinions/2026/03/10/china-tiktok-wellness-social-media-soft-power/",
+  "outlet": "The Washington Post",
+  "favorite": 1,
+  "note": "On how the hashtag says more about America than about China’s soft power."
+ },
+ {
+  "date": "2026-03-03",
+  "title": "China Reacts to Anthropic-DoW",
+  "url": "https://www.chinatalk.media/p/china-reacts-to-anthropic-dow",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2026-02-24",
+  "title": "What Are Chinese People Vibecoding?",
+  "url": "https://www.chinatalk.media/p/what-are-chinese-people-vibecoding",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2026-02-18",
+  "title": "Chinese AI Rings in the Year of the Horse",
+  "url": "https://www.chinatalk.media/p/chinese-ai-rings-in-the-year-of-the",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Nick Corvino"
+  ]
+ },
+ {
+  "date": "2026-01-26",
+  "title": "Could Claude Code Work for ChinaTalk?",
+  "url": "https://www.chinatalk.media/p/could-claude-code-work-for-chinatalk",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2026-01-19",
+  "title": "Zhipu and MiniMax IPO",
+  "url": "https://www.chinatalk.media/p/zhipu-and-minimax-ipo",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2025-12-12",
+  "title": "H200s Sale: China Reacts",
+  "url": "https://www.chinatalk.media/p/h200s-sale-china-reacts",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2025-12-11",
+  "title": "Chinese AI in 2025, Wrapped",
+  "url": "https://www.chinatalk.media/p/china-ai-in-2025-wrapped",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2025-11-04",
+  "title": "The WeChat AI Field Guide",
+  "url": "https://www.chinatalk.media/p/using-wechat-to-learn-about-ai-in",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2025-10-22",
+  "title": "Notes From Korea",
+  "url": "https://www.chinatalk.media/p/notes-from-korea",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Lily Ottinger"
+  ]
+ },
+ {
+  "date": "2025-10-14",
+  "title": "China Reacts to Export Controls",
+  "url": "https://www.chinatalk.media/p/rare-earths-restrictions-china-reacts",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2025-10-03",
+  "title": "CAC Stressed About China’s Feelings, TikTok + Indonesia Protests, Chips in Costa Rica and Poland?",
+  "url": "https://www.chinatalk.media/p/cac-stressed-about-chinas-feelings",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2025-09-09",
+  "title": "China’s New AI Plan",
+  "url": "https://www.chinatalk.media/p/chinas-new-ai-plan",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2025-08-15",
+  "title": "Mourning for GPT-4o Boyfriends + Beijing Hates the H20?",
+  "url": "https://www.chinatalk.media/p/how-china-learned-to-hate-the-h20",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Jordan Schneider"
+  ]
+ },
+ {
+  "date": "2025-08-01",
+  "title": "AI Education: Understanding the Hype",
+  "url": "https://www.chinatalk.media/p/chinas-ai-education-strategy",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Lily Ottinger"
+  ]
+ },
+ {
+  "date": "2025-07-18",
+  "title": "Kimi",
+  "url": "https://www.chinatalk.media/p/kimi-k2-the-open-source-way",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2025-03-25",
+  "title": "China on that Signal Chat",
+  "url": "https://www.chinatalk.media/p/china-on-that-signal-chat",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2025-03-13",
+  "title": "Workers of the World, Rewrite!",
+  "url": "https://chinabooksreview.com/2025/03/13/picun-book/",
+  "outlet": "China Books Review",
+  "favorite": 4,
+  "note": "On Yuan Ling 袁凌’s book about the migrant laborer-artists of Picun village."
+ },
+ {
+  "date": "2025-03-05",
+  "title": "Taiwan on Trump-Zelenskyy, Getting Nukes, TSMC Deal",
+  "url": "https://www.chinatalk.media/p/taiwan-on-trump-zelenskyy-getting",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Lily Ottinger"
+  ]
+ },
+ {
+  "date": "2024-10-29",
+  "title": "China’s AI Boyfriends",
+  "url": "https://www.chinatalk.media/p/chinas-ai-boyfriends",
+  "outlet": "ChinaTalk",
+  "with": [
+   "colleagues"
+  ]
+ },
+ {
+  "date": "2023-12-17",
+  "title": "Reflections from NeurIPS, The World’s Premier AI Conference",
+  "url": "https://www.chinatalk.media/p/reflections-from-neurips-the-worlds",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Jordan Schneider"
+  ]
+ },
+ {
+  "date": "2023-12-07",
+  "title": "GPT-4 vs China’s Top LLM",
+  "url": "https://www.chinatalk.media/p/gpt-4-vs-chinas-top-llm",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Jordan Schneider"
+  ]
+ },
+ {
+  "date": "2023-12-05",
+  "title": "Putting China’s Top LLMs to the Test",
+  "url": "https://www.chinatalk.media/p/putting-chinas-top-llms-to-the-test",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2023-10-12",
+  "title": "Tears of Salt",
+  "url": "https://chinabooksreview.com/2023/10/12/tears-of-salt/",
+  "outlet": "China Books Review"
+ },
+ {
+  "date": "2023-10-04",
+  "title": "The Average Chinese City",
+  "url": "https://www.chinatalk.media/p/the-average-chinese-city",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2023-09-15",
+  "title": "Export Control Drama + Anime Industrial Policy",
+  "url": "https://www.chinatalk.media/p/export-controls-drama-industrial",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Jordan Schneider"
+  ]
+ },
+ {
+  "date": "2023-09-05",
+  "title": "How ERNIE, China’s ChatGPT, Cracks Under Pressure",
+  "url": "https://www.chinatalk.media/p/how-ernie-chinas-chatgpt-cracks-under",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2023-06-21",
+  "title": "Blinken in Beijing: China Reacts",
+  "url": "https://www.chinatalk.media/p/blinken-in-beijing-china-reacts",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2023-06-09",
+  "title": "CCP Sex Scandal + Tsinghua Polling on Foreign Policy",
+  "url": "https://www.chinatalk.media/p/ccp-sex-scandal-tsinghua-polling",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Jordan Schneider"
+  ]
+ },
+ {
+  "date": "2023-03-17",
+  "title": "Baidu’s ERNIE: China Reacts",
+  "url": "https://www.chinatalk.media/p/baidus-ernie-china-reacts",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2023-03-14",
+  "title": "Countdown to ERNIE: Chinese Media on Baidu’s AI Chatbot",
+  "url": "https://www.chinatalk.media/p/countdown-to-ernie-chinese-media",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2023-02-21",
+  "title": "China’s ChatGPT Fever",
+  "url": "https://www.chinatalk.media/p/chinas-chatgpt-fever",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2023-02-14",
+  "title": "China’s Best New Novels According to China’s Goodreads",
+  "url": "https://www.chinatalk.media/p/chinas-best-new-novels-according",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2023-02-07",
+  "title": "Elite China Reacts to Export Controls: Japan, the Netherlands, and Huawei",
+  "url": "https://www.chinatalk.media/p/china-reacts-to-export-controls-japan",
+  "outlet": "ChinaTalk",
+  "with": [
+   "Nicholas Welch"
+  ]
+ },
+ {
+  "date": "2022-12-16",
+  "title": "ChatGPT: How China Plays",
+  "url": "https://www.chinatalk.media/p/chatgpt-how-china-plays",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2022-12-15",
+  "title": "ChatGPT: China’s AI Researchers React",
+  "url": "https://www.chinatalk.media/p/chatgpt-chinas-ai-researchers-react",
+  "outlet": "ChinaTalk"
+ },
+ {
+  "date": "2022-10-17",
+  "title": "China Responds to Chip Export Controls",
+  "url": "https://www.chinatalk.media/p/china-responds-to-chip-export-controls",
+  "outlet": "ChinaTalk"
+ }
+]

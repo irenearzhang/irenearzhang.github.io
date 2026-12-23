@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#FFFEFA"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#E6DDD0" stroke-width="2.5"/>
+  <!-- Marimekko-inspired coral four-petal bloom -->
+  <circle cx="32" cy="21" r="9.5" fill="#D95F6B" fill-opacity="0.88"/>
+  <circle cx="43" cy="30" r="8.5" fill="#E9B949" fill-opacity="0.86"/>
+  <circle cx="21" cy="30" r="8.5" fill="#D95F6B" fill-opacity="0.78"/>
+  <circle cx="32" cy="37" r="8" fill="#E2848E" fill-opacity="0.85"/>
+  <circle cx="32" cy="29" r="5" fill="#1B2D25"/>
+  <!-- Forest-mint river curve -->
+  <path d="M12 49 Q22 43 32 49 T52 49" stroke="#2E9E7A" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M18 54.5 Q25 50.5 32 54.5 T46 54.5" stroke="#4ECBA0" stroke-width="2" stroke-linecap="round"/>
+</svg>

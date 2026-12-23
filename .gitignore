@@ -1,0 +1,14 @@
+# Library exports and working copies can include private notes. Keep them outside the site.
+*.csv
+*.tsv
+*.xlsx
+*.bak
+*.tmp
+.env
+.env.*
+
+# Local tools
+.DS_Store
+.build-*/
+__pycache__/
+.venv/

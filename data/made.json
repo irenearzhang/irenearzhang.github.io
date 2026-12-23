@@ -1,0 +1,12 @@
+[
+ {
+  "title": "Finding China’s Data Centers",
+  "url": "https://edwc.vercel.app",
+  "note": "An interactive story about “Eastern Data, Western Compute” 东数西算, the plan to move China’s computing west. Made with Nick Corvino, to go with <a href=\"https://www.chinatalk.media/p/eastern-data-western-compute-is-fake\">our piece on why it’s “fake”</a>."
+ },
+ {
+  "title": "Highlight to Docs",
+  "url": "https://github.com/irenearzhang/highlight-to-docs",
+  "note": "A Chrome extension for close reading. Highlight any page in three colours (quote, fact, follow-up), add notes, and send it all to a Google Doc."
+ }
+]

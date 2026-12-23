@@ -1,0 +1,81 @@
+[
+ {
+  "id": "podcasts",
+  "title": "Podcasts",
+  "items": [
+   {
+    "title": "Kimi and Xi",
+    "outlet": "ChinaTalk",
+    "date": "2026-07",
+    "url": "https://www.chinatalk.media/p/kimi-k3-and-xis-ai-speech"
+   },
+   {
+    "title": "Chinese Peptides",
+    "outlet": "ChinaTalk",
+    "date": "2026-02",
+    "url": "https://podcasts.apple.com/us/podcast/chinese-peptides-reported-podcast-special-edition/id1289062927?i=1000749482362"
+   },
+   {
+    "title": "Anthropicology",
+    "outlet": "SAIL Media, with Kai Williams",
+    "date": "2026-01",
+    "url": "https://substack.com/@irenezhang/p-186227332"
+   },
+   {
+    "title": "Making Clothes in China",
+    "outlet": "ChinaTalk",
+    "date": "2024-07",
+    "url": "https://open.spotify.com/episode/0uASH0CWcd633DjxhTKIg9"
+   }
+  ],
+  "intro": "I’ve interviewed the novelist <a href=\"https://www.chinatalk.media/p/ken-liu-on-ai-and-freedom\">Ken Liu</a>, <a href=\"https://www.chinatalk.media/p/why-a-chinese-ai-labs-product-lead\">Richard Bian</a> of Ant Ling, <a href=\"https://www.chinatalk.media/p/the-zai-playbook\">Zixuan Li</a> of Z.ai, Professor <a href=\"https://www.chinatalk.media/p/the-rise-of-chinas-electric-vehicle\">Fengming Lu</a> on China’s electric cars, the Chinese tech satirist <a href=\"https://www.chinatalk.media/p/how-to-make-fun-of-chinese-ai\">Xianyu 咸鱼</a>, and researchers <a href=\"https://podcasts.apple.com/us/podcast/robots-china-west-competition-and-taiwans-role-in/id1289062927?i=1000806677614\">Sunny Cheung and Nathanael Cheng</a> on Taiwan and robots."
+ },
+ {
+  "id": "press",
+  "title": "Quoted or cited in",
+  "items": [
+   {
+    "title": "America’s AI Push in Southeast Asia Faces a China Problem",
+    "outlet": "Politico",
+    "date": "2026-09",
+    "url": "https://www.politico.com/news/2026/09/24/america-southeast-asia-china-ai-chips-01088982"
+   },
+   {
+    "title": "Semafor China: Building While Breaking",
+    "outlet": "Semafor",
+    "date": "2026-09",
+    "url": "https://www.semafor.com/newsletter/09/08/2026/semafor-china-building-while-breaking"
+   },
+   {
+    "title": "China’s Data Centers Face Little Pushback Amid AI Boom",
+    "outlet": "NBC News",
+    "date": "2026-08",
+    "url": "https://www.nbcnews.com/tech/tech-news/data-center-politics-china-vote-controversy-debate-pro-con-rcna589411"
+   },
+   {
+    "title": "Beijing Signals Tiered Governance of Open-Weight Models",
+    "outlet": "Jamestown Foundation",
+    "date": "2026-08",
+    "url": "https://jamestown.org/beijing-signals-tiered-governance-of-open-weight-models/"
+   },
+   {
+    "title": "How ByteDance Made China’s Most Popular AI Chatbot",
+    "outlet": "Wired",
+    "date": "2025-10",
+    "url": "https://www.wired.com/story/bytedance-doubao-chatbot-popularity/"
+   },
+   {
+    "title": "So, Are You Pregnant Yet? China’s In-Your-Face Push for More Babies.",
+    "outlet": "The New York Times",
+    "date": "2024-10",
+    "url": "https://www.nytimes.com/2024/10/08/world/asia/china-women-children-abortions.html"
+   },
+   {
+    "title": "Two ‘unabashedly feminist’ Chinese novels top China’s Goodreads book list",
+    "outlet": "Semafor",
+    "date": "2023-02",
+    "url": "https://www.semafor.com/article/02/17/2023/two-feminist-chinese-novels-enter-top-book-list-by-chinas-goodreads"
+   }
+  ]
+ }
+]

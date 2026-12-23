@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="10" viewBox="0 0 144 10" fill="none">
+  <rect width="144" height="10" fill="#F8F6EF"/>
+  <!-- Marimekko-inspired organic botanical bead & petal selvage -->
+  <ellipse cx="14" cy="5" rx="5.2" ry="3.4" fill="#D95F6B"/>
+  <circle cx="14" cy="5" r="1.4" fill="#F8F6EF"/>
+  <path d="M31 7.2 Q36 2.5 41 7.2" stroke="#4ECBA0" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="56" cy="5" r="3.4" fill="#E9B949"/>
+  <ellipse cx="76" cy="5" rx="4.6" ry="3.0" transform="rotate(-12 76 5)" fill="#227D62"/>
+  <circle cx="96" cy="5" r="3.6" fill="#D95F6B" fill-opacity="0.72"/>
+  <path d="M111 3.2 Q116 7.8 121 3.2" stroke="#235A84" stroke-width="1.9" stroke-linecap="round" stroke-opacity="0.75"/>
+  <circle cx="134" cy="5" r="2.7" fill="#4ECBA0"/>
+</svg>
